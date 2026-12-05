@@ -1,0 +1,22 @@
+# Entorno virtual
+.venv/
+
+# Datos pesados y regenerables
+data/raw/
+data/processed/
+db/
+*.sqlite
+*.sqlite3
+*.db
+
+# Python
+__pycache__/
+*.py[cod]
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Editor y sistema
+.vscode/
+Thumbs.db
+desktop.ini
