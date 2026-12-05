@@ -1,0 +1,20 @@
+# Entorno virtual
+.venv/
+
+# Python
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+
+# Variables de entorno
+.env
+
+# Respaldos temporales de Tableau y Power BI
+*.twbr
+*.tmp
+~$*
+
+# Sistema operativo
+Thumbs.db
+desktop.ini
+.DS_Store
