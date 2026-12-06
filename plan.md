@@ -42,7 +42,7 @@ de fatalidad por cada $100\,000$ trabajadores.
 
 ## Reglas
 - Cada subcarpeta tiene su propio requirements.txt con versiones exactas.
-- Un solo .venv en la raíz (Python 3.12), ignorado por git.
+- Un .venv propio en cada subcarpeta, porque las versiones de librerías difieren entre proyectos. Todos ignorados por git.
 - Rutas relativas revisadas para que cada notebook corra desde su subcarpeta.
 - Cada dashboard incluye archivo fuente, capturas y link en vivo.
 - Plantilla única de README en cada subcarpeta.
