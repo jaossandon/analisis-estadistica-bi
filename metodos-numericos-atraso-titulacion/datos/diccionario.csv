@@ -1,0 +1,16 @@
+variable,codigo,etiqueta
+area,0,Administración y Comercio
+area,1,Agropecuaria
+area,2,Arte y Arquitectura
+area,3,Ciencias Básicas
+area,4,Ciencias Sociales
+area,5,Derecho
+area,6,Educación
+area,7,Humanidades
+area,8,Salud
+area,9,Tecnología
+jornada,0,A Distancia
+jornada,1,Diurna
+jornada,2,Otra
+jornada,3,Semipresencial
+jornada,4,Vespertina

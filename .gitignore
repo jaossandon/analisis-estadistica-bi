@@ -9,6 +9,13 @@ __pycache__/
 # Variables de entorno
 .env
 
+# Datos crudos (se descargan desde la fuente oficial)
+**/datos/raw/
+
+# Compilados de C++
+*.exe
+*.o
+
 # Respaldos temporales de Tableau y Power BI
 *.twbr
 *.tmp
